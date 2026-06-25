@@ -1,0 +1,6 @@
+{
+  "name": "TA Resume Screener",
+  "description": "Smart resume screener analyzing candidate suitability for a given job description using Deepseek LLM.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
